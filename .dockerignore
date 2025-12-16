@@ -1,0 +1,10 @@
+.venv
+.git
+__pycache__
+.env
+.idea
+.python-version
+*.pyc
+*.pyo
+*.pyd
+.db
